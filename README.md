@@ -1,4 +1,5 @@
 # 📊 AI Smart ERP
+🔗 **Live Demo:** [AI Smart ERP on Streamlit](https://asarudeen03-ai-smart-erp-app-jwzvjd.streamlit.app/)
 
 An AI-powered Enterprise Resource Planning (ERP) Analytics System built using Python, Streamlit, Data Analytics, and Machine Learning.
 
